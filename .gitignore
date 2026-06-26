@@ -1,0 +1,67 @@
+# --- Secrets & credentials ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Vector index (generated locally) ---
+chroma-db/
+
+# --- Lecture PDFs (private / copyrighted — keep local only) ---
+docs/**
+!docs/.gitkeep
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# --- Testing & tooling ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# --- IDEs & editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs & temp files ---
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# --- Jupyter (if used later) ---
+.ipynb_checkpoints/
+
+# --- Streamlit ---
+.streamlit/cache/
